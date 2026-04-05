@@ -1,0 +1,26 @@
+# v0 sandbox internal files
+__v0_runtime_loader.js
+__v0_devtools.tsx
+__v0_jsx-dev-runtime.ts
+.snowflake/
+.v0-trash/
+.vercel/
+next.user-config.*
+
+# ─── Environment / Secrets ────────────────────────────────────────────────────
+# SECURITY: Never commit real environment variable files.
+# Use .env.example as the committed template instead.
+.env
+.env.local
+.env.development
+.env.development.local
+.env.production
+.env.production.local
+.env.test
+.env.test.local
+.env*.local
+
+# ─── Common ignores ───────────────────────────────────────────────────────────
+node_modules
+.next/
+.DS_Store
